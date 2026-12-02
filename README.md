@@ -19,3 +19,7 @@ cmake --build build --config Release
 默认每项运算执行 10,000 次。程序在终端显示测试环境与实测均值，并保存 [实测结果 CSV](results/result.csv)。均值为总计时除以执行次数，单位为毫秒。参数准备、运算自检和结果输出均在计时区间外。
 
 追加 `--quick` 可执行每项 10 次的快速验证，结果只显示在终端。正式测试完成之后更新 `results/result.csv`，中断时可在 `results/result.<进程号>.partial.csv` 查看已完成的项目。
+
+## 开源许可证
+
+本项目采用 [GNU Affero General Public License v3 或更高版本（AGPL-3.0-or-later）](LICENSE)。随附的 [Classic MIRACL](external/MIRACL/README.md) 源码保留其原有版权和许可证声明。

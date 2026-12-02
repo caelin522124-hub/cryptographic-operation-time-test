@@ -1,0 +1,9 @@
+Notation,Operation,Group,Iterations,Average_Time_ms,Checksum,Status
+T_sm0,Scalar multiplication,G0 / secp256k1,10000,0.484150,0xf5f84bcf,complete
+T_pa0,Point addition,G0 / secp256k1,10000,0.001071,0x13721d11,complete
+T_pa1,Point addition,G1 / Type-A SSP,10000,0.027788,0x13ec094b,complete
+T_pm,Target-group multiplication,GT,10000,0.004727,0x88463120,complete
+T_mi,Modular inverse,Zq,10000,0.002373,0x3323e79a,complete
+T_sm1,Scalar multiplication,G1 / Type-A SSP,10000,4.523769,0xd9ca0414,complete
+T_hp,SHA-256 hash-to-point,G1 / Type-A SSP,10000,24.592513,0x9e6f1f48,complete
+T_bp,Bilinear pairing,G1 x G1 -> GT,10000,14.249282,0x58dfa0fd,complete
